@@ -4,7 +4,7 @@
 
 # Soundza MCP server
 
-Free sound effects, music and ambience for your AI assistant or your code. Ask for "a coin pickup and a jump sound for my platformer" and it finds them on [Soundza](https://soundza.com/developers?utm_source=github&utm_medium=readme), downloads the files and wires them in.
+Free sound effects, music and ambience for your AI assistant or your code. Ask for "a coin pickup and a jump sound for my platformer" and it finds them on [Soundza](https://soundza.com/developers?utm_source=github&utm_medium=readme), downloads the files and wires them in. If nothing in the library fits, it can generate a new sound effect from a prompt.
 
 Thousands of sounds · 35 metadata fields per sound · free for commercial use
 
@@ -36,6 +36,7 @@ Then run `/mcp`, choose soundza and sign in in the browser.
 | `get_sound` | One sound's full metadata |
 | `search_packs` / `get_pack` | Themed packs and their sounds |
 | `download_sound` | A link to the full-quality file, a ready `curl` command and the sound's page |
+| `generate_sound` | A new sound effect from a text prompt, up to 10 seconds, made with AI: free, 250 a week |
 
 ## Claude Code skill
 
@@ -55,6 +56,6 @@ The same library over HTTP, with a free API key: `https://api.soundza.com/v1`. [
 
 ## Free to use
 
-Every sound is free to use in personal and commercial projects, with no attribution needed. We'd love a link back to soundza.com when you share what you make: [how to credit](https://soundza.com/developers#credit). The example code in this repo is MIT licensed.
+Every sound is free to use in personal and commercial projects, with no attribution needed. We'd love a link back to soundza.com when you share what you make: [how to credit](https://soundza.com/developers#credit). Generated sounds are made with AI and say so. The example code in this repo is MIT licensed.
 
 Questions: admin@soundza.com

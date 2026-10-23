@@ -1,6 +1,6 @@
 ---
 name: soundza
-description: Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza. Use when someone asks for sound effects, SFX, UI sounds, whooshes, transitions, ambience, background music, or to "make it sound better".
+description: Find, audition and add free sound effects, ambience or music to a game, video or app with Soundza. Use when someone asks for sound effects, SFX, UI sounds, whooshes, transitions, ambience, background music, to "make it sound better", or to generate a new sound effect.
 ---
 
 # Add sounds with Soundza
@@ -9,7 +9,7 @@ Soundza (soundza.com) is a free library of sound effects, music and ambience. Ev
 
 ## 1. Connect
 
-If the Soundza tools (`search_sounds`, `get_sound`, `download_sound`) are available, go to step 2.
+If the Soundza tools (`search_sounds`, `get_sound`, `download_sound`, `generate_sound`) are available, go to step 2.
 
 Otherwise, ask the person to add the server and sign in once:
 
@@ -56,16 +56,20 @@ For each slot, show three to five results: title, length, and the `listen_url` s
 
 Call `download_sound` once per chosen sound. It returns a link that lasts 15 minutes and a ready `curl` command. Run it right away and save under the project's asset folder with a name that says what the sound is for (`public/sounds/coin.wav`). Use the file's own extension. Don't download alternates "just in case", and don't bulk-download the library.
 
-## 6. Wire them in
+## 6. Nothing fits? Generate it
+
+If no result works for a slot, call `generate_sound` with a plain, specific prompt: what makes the sound, the material, the action (`{"prompt": "retro 8-bit coin pickup", "duration_seconds": 1, "takes": 3}`). It's free, takes about 10 seconds, and works for sound effects and short ambiences up to 10 seconds, not music or speech. Play the takes' `preview_url`s for the person, then save the one they pick with the curl command it returns. Tell them it's AI-generated. Over REST it's `POST /v1/generations` with the same fields.
+
+## 7. Wire them in
 
 Use the audio code the project already has. Each sound has `sync_ms`, where its main hit lands (null means 0): start it `sync_ms` before the moment it belongs to, so the hit lands on the moment. Keep music beds well under effects and dialogue (around volume 0.2-0.35).
 
 Keep a small manifest next to the assets (id, file, page URL) so each sound can be traced back.
 
-## 7. Credit (optional)
+## 8. Credit (optional)
 
 Credit isn't required. If the person shares what they make, a link back to soundza.com is appreciated: a line in the credits, the store page, or a video description.
 
 ## Limits
 
-Free accounts allow plenty for one project. On a rate-limit error, wait the time it gives and tell the person. Don't use sounds to train AI models, and don't resell or redistribute a sound unmodified on its own.
+Free accounts allow plenty for one project. Generation is 250 a week per account, one at a time. On a rate-limit error, wait the time it gives and tell the person. Don't use sounds to train AI models, and don't resell or redistribute a sound unmodified on its own.
