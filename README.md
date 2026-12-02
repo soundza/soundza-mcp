@@ -54,6 +54,8 @@ The same library over HTTP, with a free API key: `https://api.soundza.com/v1`. [
 
 [Godot](examples/godot) · [Phaser](examples/phaser) · [Python](examples/python)
 
+More copy-paste examples for the REST API (curl, JavaScript, Python, Godot, Phaser), including 20 sample sounds you can download with no key: [soundza/free-sound-effects-api](https://github.com/soundza/free-sound-effects-api).
+
 ## Free to use
 
 Every sound is free to use in personal and commercial projects, with no attribution needed. We'd love a link back to soundza.com when you share what you make: [how to credit](https://soundza.com/developers#credit). Generated sounds are made with AI and say so. The example code in this repo is MIT licensed.
