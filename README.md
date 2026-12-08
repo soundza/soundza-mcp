@@ -4,9 +4,9 @@
 
 # Soundza MCP server
 
-Free sound effects, music and ambience for your AI assistant or your code. Ask for "a coin pickup and a jump sound for my platformer" and it finds them on [Soundza](https://soundza.com/developers?utm_source=github&utm_medium=readme), downloads the files and wires them in. If nothing in the library fits, it can generate a new sound effect from a prompt.
+Search free sound effects, music and ambience from your AI assistant or your code, or generate new ones with AI. Ask for "a coin pickup and a jump sound for my platformer" and it finds them on [Soundza](https://soundza.com/developers?utm_source=github&utm_medium=readme), downloads the files and wires them in. If the library has nothing that fits, ask for "a laser shot with a metallic ring" and it generates a new sound effect from your prompt. You can also ask for a music loop or a full track for your game.
 
-Thousands of sounds · 35 metadata fields per sound · free for commercial use
+Thousands of sounds · AI sound effect and music generation · 35 metadata fields per sound · free for commercial use
 
 ## Connect
 
@@ -37,6 +37,9 @@ Then run `/mcp`, choose soundza and sign in in the browser.
 | `search_packs` / `get_pack` | Themed packs and their sounds |
 | `download_sound` | A link to the full-quality file, a ready `curl` command and the sound's page |
 | `generate_sound` | A new sound effect from a text prompt, up to 10 seconds, made with AI: free, 250 a week |
+| `vary_sound` | Variations of one sound, like footsteps or hits that don't repeat, made with AI |
+| `generate_music` | A seamless music loop or a full track from a prompt, made with AI: free, 15 loops and 8 full tracks a week |
+| `get_generation` / `get_music` | Check on a generation that is still running |
 
 ## Claude Code skill
 
