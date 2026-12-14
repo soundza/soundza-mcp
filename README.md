@@ -76,7 +76,7 @@ Searching and looking things up work without a key. Everything else needs a free
 | `get_separation` | Check on a `separate_audio` job that is still running | Yes | |
 | `master_audio` | Master a finished song or mix: streaming (-14 LUFS, the default), balanced or loud | Yes | 50 masters a week |
 | `process_sound` | Trim, fade, EQ, reverb, loudness, format and more, on Soundza sounds or your own files | Yes | 1,000 calls a week |
-| `list_devices` | The effects `process_sound` and `mix_sounds` can use, with their settings | Yes | |
+| `list_devices` | The effects `process_sound` and `mix_sounds` can use, with their settings | No | |
 | `mix_sounds` | Combine up to 8 sounds into one file, each with its own start time, gain in dB and effects | Yes | 1,000 mixes a week |
 | `send_feedback` | Tell the Soundza team about a missing sound, wrong results, a bug or a limit | No | 10 a day |
 
