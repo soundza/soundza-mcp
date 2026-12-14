@@ -38,7 +38,7 @@ Then run `/mcp`, choose soundza and sign in in the browser.
 | `download_sound` | A link to the full-quality file, a ready `curl` command and the sound's page |
 | `generate_sound` | A new sound effect from a text prompt, up to 10 seconds, made with AI: free, 250 a week |
 | `vary_sound` | Variations of one sound, like footsteps or hits that don't repeat, made with AI |
-| `generate_music` | A seamless music loop or a full track from a prompt, made with AI: free, 15 loops and 8 full tracks a week |
+| `generate_music` | A seamless music loop or a full track from a prompt, made with AI: free, 15 loops and 5 full tracks a week |
 | `get_generation` / `get_music` | Check on a generation that is still running |
 
 ## Claude Code skill
