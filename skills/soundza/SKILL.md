@@ -5,7 +5,7 @@ description: Find, audition and add free sound effects, ambience or music to a g
 
 # Add sounds with Soundza
 
-Soundza (soundza.com) is a free library of sound effects, music and ambience. Every sound is free to use in personal and commercial projects, with no attribution needed. You search, the person picks from free previews, and you download only what they chose.
+Soundza (soundza.com) is a free library of sound effects, music and ambience, and it can generate a new sound effect or music track when the library doesn't have what you need. Every sound is free to use in personal and commercial projects, with no attribution needed. You search, the person picks from free previews, and you download only what they chose.
 
 ## 1. Connect
 
